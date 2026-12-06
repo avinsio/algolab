@@ -1,0 +1,2 @@
+# Architecture
+curriculum.ts contains static content; engine.ts contains pure scheduling and budget functions; storage.ts defines IndexedDB and validation; main.tsx contains routing and UI. Review intervals are heuristics, not validated mastery scores. Future work should split page components and add separate attempt and session tables, versioned backup envelopes, and worker-isolated execution. No backend is required.
